@@ -1,11 +1,12 @@
 import React from 'react';
+import my_photo from '/images/qqq1.jpg';
 
 const About = () => {
     return (
         <section id="about" className="container my-5">
             <div className="row align-items-center">
                 <div className="col-md-4">
-                    <img src="../images/qqq1.jpg" alt="Фото" className="img-fluid rounded-circle" />
+                    <img src={my_photo} alt="Фото" className="img-fluid rounded-circle" />
                 </div>
                 <div className="col-md-8">
                     <h2>О себе</h2>
